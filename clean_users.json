@@ -1,0 +1,12 @@
+{
+    "cleaned_users": [
+        {
+            "name": "Kudzai",
+            "age": 24
+        },
+        {
+            "name": "Mike",
+            "age": 18
+        }
+    ]
+}
